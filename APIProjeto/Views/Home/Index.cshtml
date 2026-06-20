@@ -1,0 +1,35 @@
+﻿@model IEnumerable<Postagem>
+
+@{
+	ViewData["Title"] = "Home";
+}
+
+<header class="p-3 bg-dark text-white text-center">
+	<h2>Bem-Vindo ao PRojeto API</h2>
+</header>
+<main class="container my-5">
+	<div class="row">
+		@foreach (var post in Model)
+		{
+			<div class-"col-md mb-4">
+				<div class="card h-100'">
+					<div class="card-body">
+						<h5 class="card-title">@post.Title></h5>
+						<p class="card-text">@post.Body</p>
+
+					</div>
+
+				</div>
+
+			</div>
+			
+		}
+
+	</div>
+</main>
+
+<footer class="footer mt-auto py-3 bg-light text-center">
+	<div class="container">
+		<span>&copy; - 2026</span>
+	</div>
+</footer>
